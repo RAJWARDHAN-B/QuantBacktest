@@ -8,10 +8,13 @@ The project is a historical daily-data event-driven backtester with a mean-rever
 
 ```text
 src/quant_backtester/  Application package and dashboard
+docs/                  Project documentation
 tests/                 Automated tests
 data/                  Local market data (ignored by Git)
 reports/               Generated charts and reports (ignored by Git)
 ```
+
+See the [architecture diagram](docs/architecture.md).
 
 ## Setup
 
