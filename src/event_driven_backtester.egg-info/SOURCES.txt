@@ -11,11 +11,15 @@ src/quant_backtester/cli.py
 src/quant_backtester/dashboard.py
 src/quant_backtester/data.py
 src/quant_backtester/events.py
+src/quant_backtester/features.py
+src/quant_backtester/ml_strategy.py
+src/quant_backtester/models.py
 src/quant_backtester/multi_asset.py
 src/quant_backtester/performance.py
 src/quant_backtester/portfolio.py
 src/quant_backtester/research.py
 src/quant_backtester/returns.py
+src/quant_backtester/risk.py
 src/quant_backtester/strategy.py
 tests/test_backtest.py
 tests/test_cli.py
@@ -25,4 +29,5 @@ tests/test_package.py
 tests/test_performance.py
 tests/test_portfolio.py
 tests/test_research.py
+tests/test_risk.py
 tests/test_strategy.py

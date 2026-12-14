@@ -172,6 +172,7 @@ def main() -> None:
                     max_portfolio_exposure=float(max_portfolio_exposure),
                     market_impact_bps=float(market_impact_bps),
                 )
+                metrics = performance_report(result.equity_curve, result.trades)
                 st.session_state["backtest_prices"] = prices
                 st.session_state["backtest_universe"] = "Single asset"
                 st.session_state["backtest_symbol"] = symbol
